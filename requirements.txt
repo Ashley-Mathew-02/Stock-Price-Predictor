@@ -1,0 +1,4 @@
+yfinance
+scikit-learn
+matplotlib
+numpy
